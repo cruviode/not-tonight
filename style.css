@@ -1,0 +1,17 @@
+/* The app's own colours: a dark room at night with one lamp on. */
+:root { --night: #14151F; --dusk: #1F2233; --line: #34374F; --paper: #EDE8DE; --haze: #A9A7B9; --lamp: #E9B872; }
+* { box-sizing: border-box; }
+html { background: var(--night); color: var(--paper); font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+body { margin: 0 auto; max-width: 42rem; padding: 2.5rem 1.25rem 4rem; }
+header { display: flex; align-items: center; gap: 1rem; margin-bottom: 2.5rem; }
+header img { width: 64px; height: 64px; border-radius: 14px; }
+header a { color: var(--paper); text-decoration: none; font-weight: 600; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: 2.1rem; line-height: 1.2; margin: 0 0 1rem; }
+h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: 1.4rem; margin: 2.5rem 0 0.5rem; }
+h3 { font-size: 1rem; margin: 1.5rem 0 0.25rem; }
+p, li { color: var(--paper); }
+.quiet { color: var(--haze); }
+a { color: var(--lamp); }
+a:focus-visible { outline: 2px solid var(--lamp); outline-offset: 3px; border-radius: 4px; }
+.card { background: var(--dusk); border-radius: 16px; padding: 1.25rem 1.25rem; margin: 1.5rem 0; }
+footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--haze); }
