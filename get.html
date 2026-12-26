@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not Tonight: a day counter for no contact</title>
+<meta name="description" content="A free day counter for no contact after a breakup, a 90-second pause for when you want to text them, and a private journal. For iPhone.">
+<!-- Reached from ads only. Kept out of search so the download link's campaign name counts ad visitors and nobody else. -->
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+<style>
+/* This page only. Colours and type come from style.css. */
+body.get { max-width: 27rem; padding-top: 1.5rem; padding-bottom: 2.5rem; }
+.get header { margin-bottom: 2rem; }
+.get header img { width: 44px; height: 44px; border-radius: 10px; }
+.get h1 { font-size: clamp(1.9rem, 10.8vw, 2.35rem); line-height: 1.12; margin-bottom: 0.9rem; }
+.get h1 span { display: block; }
+.get .lede { margin: 0 0 1.5rem; }
+.get .store {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 60px; padding: 0.75rem 1.25rem; border-radius: 20px;
+  background: var(--lamp); color: #1B1508;
+  font-weight: 700; font-size: 1.05rem; text-decoration: none; text-align: center;
+}
+.get .store:active { transform: scale(0.985); }
+.get .store:focus-visible { outline-offset: 4px; border-radius: 20px; }
+.get .terms { margin: 0.75rem 0 0; text-align: center; font-size: 0.9rem; color: var(--haze); }
+/* The app's Today screen, lit from behind by the one lamp. */
+.get .screen { position: relative; margin: 2.75rem auto 0; max-width: 19rem; }
+.get .screen::before {
+  content: ""; position: absolute; inset: -12% -22%; z-index: -1;
+  background: radial-gradient(closest-side, rgba(233, 184, 114, 0.20), rgba(233, 184, 114, 0));
+  animation: lamp 1.6s ease-out both;
+}
+.get .screen img { display: block; width: 100%; height: auto; border-radius: 2.4rem; border: 2px solid #666A8A; }
+.get footer { margin-top: 3rem; }
+@keyframes lamp { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .get .screen::before { animation: none; } .get .store:active { transform: none; } }
+</style>
+</head>
+<body class="get">
+<header><img src="icon.png" alt=""><span>Not Tonight</span></header>
+<main>
+<h1><span>Not forever.</span> <span>Just not tonight.</span></h1>
+<p class="lede">A day counter for no contact after a breakup, with a 90-second pause for the moment you want to text them, and a private journal.</p>
+<a class="store" href="https://apps.apple.com/app/apple-store/id6840470253?pt=125954012&amp;ct=meta&amp;mt=8">Download on the App Store</a>
+<p class="terms">Free for iPhone. No account. No subscription.</p>
+<div class="screen">
+<img src="today.jpg" width="692" height="1500" alt="The app's main screen: 15 days of no contact, a dot for each day kept, and a button that says “I want to text them”.">
+</div>
+</main>
+<footer><p>Not Tonight is published by Cruvio. <a href="./">Help</a> · <a href="privacy.html">Privacy policy</a></p></footer>
+</body>
+</html>
